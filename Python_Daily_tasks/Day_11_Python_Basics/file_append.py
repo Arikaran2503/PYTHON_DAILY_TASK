@@ -1,0 +1,5 @@
+file = open("student.txt", "a")
+file.write("\nI practice Python every day.")
+file.write("\nToday I learned File Handling.")
+file.close()
+print("New content added successfully!")

@@ -1,0 +1,6 @@
+file = open("student.txt", "w")
+file.write("Welcome to Python File Handling!\n")
+file.write("My name is Arikaran.\n")
+file.write("I am learning Python.")
+file.close()
+print("File created successfully!")
